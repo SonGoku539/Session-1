@@ -1,0 +1,15 @@
+body {
+    background-color: #3b1f1f;
+}
+p {
+    color: #1e2025;
+}
+section {
+    background-color: #ffcba4;
+    padding: 20px;
+    border-radius: 10px;
+}
+h2 {
+    color: #8a1a3b;
+    font-family: 'Arial', sans-serif;
+}
